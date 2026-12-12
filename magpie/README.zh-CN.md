@@ -30,7 +30,7 @@ metrixbar://install/magpie?registry_url=https%3A%2F%2Fraw.githubusercontent.com%
 也可以直接导入文件，但直接导入的看板收不到更新。
 
 ```text
-metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fthedavidweng%2Fmetrix-bar%2Fmain%2Fmagpie%2Fmagpie.bar&sha256=2b15d8d3fa6f134bb0c76653bfbee021e534e818409bd0246ee7074c98b19a5f
+metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fthedavidweng%2Fmetrix-bar%2Fmain%2Fmagpie%2Fmagpie.bar&sha256=d48159eccab53eb18ce8b0ce46f4ac73a821c26119994106afd0af1e0e5c68be
 ```
 
 ## 配置
