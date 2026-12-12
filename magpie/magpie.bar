@@ -1537,7 +1537,8 @@ function widgetTree(demand) {
 
 let panelShortcut = "";
 async function syncShortcut(next) {
-  if (next === panelShortcut) return;
+  // Hosts without the shortcut API keep working; the optional shortcut just stays inactive.
+  if (typeof $metrix.registerShortcut !== "function" || next === panelShortcut) return;
   try {
     if (panelShortcut) await $metrix.unregisterShortcut(panelShortcut);
     panelShortcut = "";

@@ -30,7 +30,7 @@ metrixbar://install/magpie?registry_url=https%3A%2F%2Fraw.githubusercontent.com%
 Or import the file directly. A direct import does not receive updates.
 
 ```text
-metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fthedavidweng%2Fmetrix-bar%2Fmain%2Fmagpie%2Fmagpie.bar&sha256=d48159eccab53eb18ce8b0ce46f4ac73a821c26119994106afd0af1e0e5c68be
+metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fthedavidweng%2Fmetrix-bar%2Fmain%2Fmagpie%2Fmagpie.bar&sha256=b0463eab4a83838cfe06b2a350a4b476ea0bc147c5bc0aba88e1db77d285dad2
 ```
 
 ## Set up
